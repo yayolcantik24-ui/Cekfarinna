@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farin Shop - Deposit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="menu-hamburger" id="menuBtn">☰</div>
+        <div class="card">
+            <h1>Deposit Saldo</h1>
+            <p>Saldo saat ini: <span id="currentBalanceDeposit">Rp 0</span></p>
+            <input type="number" id="depositAmount" placeholder="Jumlah (min 10.000)">
+            <button id="createDepositBtn" class="btn-primary">Buat QRIS Deposit</button>
+            <div id="depositInfo"></div>
+            <button id="cancelDepositBtn" class="btn-danger" style="display:none">Batalkan Deposit</button>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <button id="closeSidebar">✕</button>
+        <a href="index.html">🏠 Dashboard</a>
+        <a href="beli.html">🛒 Beli OTP</a>
+        <a href="deposit.html">💰 Deposit</a>
+        <a href="profil.html">👤 Profil</a>
+        <a href="activity.html">📋 Activity</a>
+        <button id="logoutBtn">🚪 Logout</button>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <div id="csBtn" class="floating-cs">💬</div>
+    <div id="csPopup" class="cs-popup">
+        <a href="#" id="waLink" class="wa" target="_blank">WhatsApp</a>
+        <a href="#" id="tgLink" class="tg" target="_blank">Telegram</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

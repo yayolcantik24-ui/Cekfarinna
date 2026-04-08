@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farin Shop - Beli OTP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="menu-hamburger" id="menuBtn">☰</div>
+        <div class="card">
+            <h1>Beli OTP</h1>
+            <select id="serviceSelect">
+                <option value="">Pilih Layanan</option>
+            </select>
+            <select id="countrySelect" style="display:none">
+                <option value="">Pilih Negara</option>
+            </select>
+            <select id="operatorSelect" style="display:none">
+                <option value="">Pilih Operator</option>
+            </select>
+            <button id="orderBtn" class="btn-success" style="display:none">Beli</button>
+            <div id="orderStatus"></div>
+            <button id="cancelOrderBtn" class="btn-danger" style="display:none">Batalkan Order</button>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <button id="closeSidebar">✕</button>
+        <a href="index.html">🏠 Dashboard</a>
+        <a href="beli.html">🛒 Beli OTP</a>
+        <a href="deposit.html">💰 Deposit</a>
+        <a href="profil.html">👤 Profil</a>
+        <a href="activity.html">📋 Activity</a>
+        <button id="logoutBtn">🚪 Logout</button>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <div id="csBtn" class="floating-cs">💬</div>
+    <div id="csPopup" class="cs-popup">
+        <a href="#" id="waLink" class="wa" target="_blank">WhatsApp</a>
+        <a href="#" id="tgLink" class="tg" target="_blank">Telegram</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

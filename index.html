@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farin Shop - Beranda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Halaman Welcome -->
+        <div id="welcomePage" class="page active">
+            <div class="card welcome-card">
+                <h1>Farin Shop</h1>
+                <p>Tempat jual beli OTP terpercaya & cepat</p>
+                <button id="toLoginBtn" class="btn-primary">Mulai Sekarang →</button>
+            </div>
+        </div>
+
+        <!-- Halaman Login/Register -->
+        <div id="loginPage" class="page">
+            <div class="card">
+                <div class="tab-header">
+                    <button id="loginTab" class="tab active">Login</button>
+                    <button id="registerTab" class="tab">Daftar</button>
+                </div>
+                <form id="authForm">
+                    <input type="text" id="username" placeholder="Username" required>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <div id="captchaContainer">
+                        <p id="captchaQuestion"></p>
+                        <input type="number" id="captchaAnswer" placeholder="Hasil">
+                        <button type="button" id="verifyCaptchaBtn">Verifikasi</button>
+                    </div>
+                    <p id="authError" class="error"></p>
+                    <button type="submit" id="authSubmitBtn" disabled>Masuk</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Halaman Dashboard -->
+        <div id="dashboardPage" class="page">
+            <div class="menu-hamburger" id="menuBtn">☰</div>
+            <div class="card">
+                <h2>Dashboard</h2>
+                <p id="dashboardUsername"></p>
+                <div class="balance" id="dashboardBalance">Rp 0</div>
+                <div class="row">
+                    <button id="dashboardBeliBtn" class="btn-success">🛒 Beli OTP</button>
+                    <button id="dashboardDepositBtn" class="btn-primary">💰 Deposit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <button id="closeSidebar">✕</button>
+        <a href="index.html">🏠 Dashboard</a>
+        <a href="beli.html">🛒 Beli OTP</a>
+        <a href="deposit.html">💰 Deposit</a>
+        <a href="profil.html">👤 Profil</a>
+        <a href="activity.html">📋 Activity</a>
+        <button id="logoutBtn">🚪 Logout</button>
+    </div>
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Customer Service Floating -->
+    <div id="csBtn" class="floating-cs">💬</div>
+    <div id="csPopup" class="cs-popup">
+        <a href="#" id="waLink" class="wa" target="_blank">WhatsApp</a>
+        <a href="#" id="tgLink" class="tg" target="_blank">Telegram</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
